@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h2>Ajouter un Film</h2>
+  <form (ngSubmit)="ajouterFilm()">
+    <div class="mb-3">
+      <label for="title" class="form-label">Title</label>
+      <input type="text" class="form-control" id="title" [(ngModel)]="nouveaufilm.title" name="title" required>
+    </div>
+    <div class="mb-3">
+      <label for="anne" class="form-label">Anne</label>
+      <input type="number" class="form-control" id="anne" [(ngModel)]="nouveaufilm.anne" name="anne" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Ajouter</button>
+    <button type="button" class="btn btn-secondary ms-2" (click)="annuler()">Annuler</button>
+  </form>
+</div>
+
